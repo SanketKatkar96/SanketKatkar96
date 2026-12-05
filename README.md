@@ -40,9 +40,3 @@ Currently improving my programming skills and exploring modern technologies.
 ## 🚀 Keep Learning Keep Coding Keep Growing
 
 ## ⭐ Thanks for visiting my profile!
-
-
-
-
-
-bbjhgfdffdsdgiu
